@@ -15,6 +15,7 @@ Replica.one natively supports the following devices:
 * [[Raspberry Pi 4 Debian]]
 * [[SolidRun ClearFog Base]]
 * [[IEI Puzzle M801]]
+* [[VM-Test]]
 
 Download the precompiled firmware images from [here](https://drone.sartura.hr/artifacts/).
 
